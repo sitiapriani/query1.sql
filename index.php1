@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html> 
+    <head>
+        <title>Belajar cara memasukan kode PHP</title>
+</head>
+<body>
+    <p>Belajar</p>
+   
+        <?php
+            echo "Hello,";sss
+        ?>
+
+    </body>
+    </html>
